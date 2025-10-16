@@ -1,0 +1,9 @@
+{
+  "name": "IbrahimNFT #1",
+  "description": "This is Ibrahim’s first NFT in his Web3 journey.",
+  "image": "ipfs://QmYourImageHash",
+  "attributes": [
+    {"trait_type": "Level", "value": "Beginner"},
+    {"trait_type": "Power", "value": "90"}
+  ]
+}
